@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="./assets/check-icon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <title>Todo List</title>
+</head>
+
+<body>
+    <div>
+        <h1>To-Do List</h1>
+        <h2>By Emmanuel Romero</h2>
+        <div id="functionality">
+            <h4>Functionality of the website:</h4>
+            <ol>
+                <li>Enter text into the input field to add items to your list.</li>
+                <li>Click the item to mark it as complete.</li>
+                <li>Click the "X" to remove the item from your list.</li>
+            </ol>
+        </div>
+
+        <form id="user-input" action="">
+            <label for="new-todo" style="margin-right: 12px;">Enter a new todo:</label>
+            <div class="input-row">
+                <input id="new-todo" type="text" placeholder="Type your todo...">
+                <button id="add-item-btn" type="submit">
+                    <span>✚ Add</span>
+                </button>
+            </div>
+        </form>
+
+
+        <div id="todo-list-container">
+            <ul id="todo-list"></ul>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
